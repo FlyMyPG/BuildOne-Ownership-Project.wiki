@@ -55,6 +55,8 @@ Ready?  Let's go!
   
   - BuildOne Design: Most hobby/home 3D printers have a "[RepRap](https://reprap.org/wiki/RepRap)" design, where the bed moves horizontally.  The BuildOne has a "[CoreXY](https://all3dp.com/2/corexy-3d-printer-is-it-worth-buying/)" design that moves the bed vertically.  Another popular and distinctly different design is the "[delta](https://all3dp.com/2/what-is-a-delta-3d-printer-simply-explained/)" with a stationary bed, and there are yet [more designs](https://all3dp.com/know-your-fdm-3d-printers-cartesian-delta-polar-and-scara/) possible.  
 
+    Each design has its own advantages and disadvantages, meaning each can be the best for specific situations.  No single design is best overall!  For the specific case of tiny printers like the BuildOne (bed size of 15 cm or less), the highest value (quality for the price) printers in this category tend to use CoreXY for its combination of speed, accuracy and reliability.
+
 ## How do I assemble and test my BuildOne kit?  
   - Getting Ready:  
     - [Prepare your build space](https://www.robotic.industries/community/d/36-buildone-is-it-pre-assembled/7).  
