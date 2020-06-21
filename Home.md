@@ -66,6 +66,7 @@ Ready?  Let's go!
       - Nut wrenches/sockets. (sizes?)  When in doubt, a tiny 4" adjustable wrench [like this](https://smile.amazon.com/Fityle-Adjustable-Spanner-Wrench-Opening/dp/B07N2CPJPY) is useful.  
       - Screwdrivers. (flat, Phillips, others?)  
       - Combination Square [like this](https://smile.amazon.com/Johnson-Level-Tool-400EM-S-Combination/dp/B00002N5O9).  
+      - Digital Calipers [like these](https://smile.amazon.com/Digital-Caliper-Adoric-Calipers-Measuring/dp/B07DFFYCXS).  
       - Alcohol cleaning pads [like these](https://smile.amazon.com/Dynarex-Alcohol-Prep-Sterile-Medium/dp/B005BFL0RQ).  
       - Bearing and rod lubricant [like this](https://smile.amazon.com/Super-Lube-Purpose-Synthetic-Dielectric/dp/B00KU85W4G).  
 
@@ -96,9 +97,10 @@ Ready?  Let's go!
 
   - Second Print:  
     - Basic Slicing  
+     - [Calibration Cube](https://www.thingiverse.com/thing:1278865): This will tell you if your printer is square and proportional.  Digital calipers highly recommended (see above).   
      - Benchy the Boat  
        - You ***must*** print a Benchy. Nobody will acknowledge your existence until you do. It's a "Rite of Passage" for beginners.  
-       - Its by far the easiest way to get help with your printer and slicer, since ***everyone*** has printed a Benchy.
+       - Its by far the easiest way to get help with your printer and slicer, since ***everyone*** has printed a Benchy.  
        - Benchy has a [True Home](http://www.3dbenchy.com/). Please get your authentic Benchy STL file through their links.  
 
 ## How do I make my BuildOne better?  
