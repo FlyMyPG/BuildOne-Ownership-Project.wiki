@@ -59,7 +59,7 @@ Ready?  Let's go!
 
 ## How do I assemble and test my BuildOne kit?  
   - Getting Ready:  
-    - [Prepare your build space](https://www.robotic.industries/community/d/36-buildone-is-it-pre-assembled/7).  
+    - [Prepare your build space](https://www.robotic.industries/community/d/36-buildone-is-it-pre-assembled).  
     - Gather tools and consumables:  
       - ESD Gloves [like these](https://smile.amazon.com/Global-Glove-Polyurethane-Coated-Gloves/dp/B00GWRDHIM).  Electronics can be delicate, acrylic can be sharp, and skin is easily pinched!  I use these at home and work.  
       - Hex keys. (sizes? lengths?)  I prefer ball-end ones [like these](https://www.harborfreight.com/13-piece-metric-ball-end-hex-key-set-96416.html).  
@@ -73,7 +73,7 @@ Ready?  Let's go!
   - Assembly Instructions:  
     - [Clean and lubricate](https://prusacommunity.com/set-your-bearing-straight/) every bearing and shaft before assembly!  Manufacturers coat bearings to make them last in storage, not function in use.  Do this now to avoid having to take apart your BuildOne to do it later.  
     - [Manufacturer's Instructions](https://digistump.com/wiki/buildone/basekit).  
-    - [BobC's Comments on them](https://www.robotic.industries/community/d/110-wiki-assembly-instructions-some-comments-on-what-s-been-posted-so-far/9).  Most importantly, it contains a link to the ***correct*** way to assemble an E3D v6 hot-end.  
+    - [BobC's Comments on them](https://www.robotic.industries/community/d/110-wiki-assembly-instructions-some-comments-on-what-s-been-posted-so-far).  Most importantly, it contains a link to the ***correct*** way to assemble an E3D v6 hot-end.  
     
   - Installation of Basic Optional Components:  
     - Axis Upgrade  
