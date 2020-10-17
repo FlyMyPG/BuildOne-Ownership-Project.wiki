@@ -135,12 +135,12 @@ Ready?  Let's go!
 ## How do I make my prints better?
   
 ### Filament Selection:
-  - Use only PLA at first  
+  - Use only PLA at first.  
   - Generic Filament:  
     - There is very little "bad" filament on the market any more, so even inexpensive brands from reputable retailers should give excellent results.  
     - That said, beware of "too good to be true" prices on markets like eBay or AliExpress.  
     - [Amazon](https://smile.amazon.com):  
-      - "Amazon's Choice" means nothing special. It is just advertising, a tag sellers can purchace.  
+      - "Amazon's Choice" means nothing special. It is just advertising, a tag sellers can purchase.  
       - "Amazon Brand" and "AmazonBasics" mean it was made just for Amazon, and generally represents good quality and value.  
   - Examples of Name Brands:  
     - Value (good quality & price):  Hatchboxx, Solutech, eSun, Ziro  
@@ -180,10 +180,12 @@ Ready?  Let's go!
 There are multiple ways to use multiple filaments in a single print.  [Here's a great overview](https://www.fabbaloo.com/blog/2018/3/16/the-several-methods-of-dual-extrusion).  
 
 The BuildOne dual-filament option is a "filament switcher", not a "dual hot-end" system. Like most other dual-filament systems it has a second filament feed system, but comes with some advantages and disadvantages:  
+
 Advantages:  
   - No second hot-end.  
   - No special firmware.  
   - Fast and Easy to add.  
+
 Disadvantages:  
   - Slow for each color change.  Steps include:  
     - Full filament retraction  
