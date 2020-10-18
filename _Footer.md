@@ -1,1 +1,2 @@
 Licensed under [CC0 1.0 Universal (CC0 1.0) Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/)
+The original author is no longer a BuildOne Backer: Please feel free to make and update your own copy of this guide!
